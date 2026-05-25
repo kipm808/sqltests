@@ -52,7 +52,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let mut config = Config::new();
     config.host("192.168.1.220");
     config.port(1433);
-    config.authentication(AuthMethod::sql_server("kip", ".lkjlkj"));
+    config.authentication(AuthMethod::sql_server("nobody", "dontcare"));
     config.trust_cert();
 
     println!("connecting to mocksql at 192.168.1.220:1433...");
