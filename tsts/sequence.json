@@ -1,0 +1,1925 @@
+{
+  "test_suites": [
+    {
+      "name": "DDL Operations Demo",
+      "tests": [
+        {
+          "file": "01_ddl_drop_table.sql",
+          "description": "DROP TABLE IF EXISTS"
+        },
+        {
+          "file": "02_ddl_create_table.sql",
+          "description": "CREATE TABLE"
+        },
+        {
+          "file": "03_ddl_insert_data.sql",
+          "description": "INSERT initial data"
+        },
+        {
+          "file": "04_ddl_alter_table.sql",
+          "description": "ALTER TABLE ADD column"
+        },
+        {
+          "file": "05_ddl_truncate_table.sql",
+          "description": "TRUNCATE TABLE"
+        },
+        {
+          "file": "03_ddl_insert_data.sql",
+          "description": "Re-insert data after TRUNCATE"
+        }
+      ]
+    },
+    {
+      "name": "DCL Operations Demo",
+      "tests": [
+        {
+          "file": "10_dcl_grant_select.sql",
+          "description": "GRANT SELECT"
+        },
+        {
+          "file": "11_dcl_grant_insert.sql",
+          "description": "GRANT INSERT"
+        },
+        {
+          "file": "12_dcl_grant_all.sql",
+          "description": "GRANT ALL PRIVILEGES"
+        },
+        {
+          "file": "13_dcl_revoke_delete.sql",
+          "description": "REVOKE DELETE"
+        },
+        {
+          "file": "14_dcl_revoke_update.sql",
+          "description": "REVOKE UPDATE"
+        }
+      ]
+    },
+    {
+      "name": "TCL Operations Demo",
+      "tests": [
+        {
+          "file": "20_tcl_begin.sql",
+          "description": "BEGIN TRANSACTION"
+        },
+        {
+          "file": "21_tcl_update_in_transaction.sql",
+          "description": "UPDATE within transaction",
+          "report_rows_affected": true
+        },
+        {
+          "file": "22_tcl_savepoint.sql",
+          "description": "SAVEPOINT"
+        },
+        {
+          "file": "23_tcl_insert_after_savepoint.sql",
+          "description": "INSERT after savepoint"
+        },
+        {
+          "file": "24_tcl_rollback_savepoint.sql",
+          "description": "ROLLBACK TO SAVEPOINT"
+        },
+        {
+          "file": "25_tcl_commit.sql",
+          "description": "COMMIT TRANSACTION"
+        },
+        {
+          "file": "26_tcl_begin_new.sql",
+          "description": "BEGIN new transaction"
+        },
+        {
+          "file": "27_tcl_delete.sql",
+          "description": "DELETE within transaction"
+        },
+        {
+          "file": "28_tcl_rollback.sql",
+          "description": "ROLLBACK TRANSACTION"
+        },
+        {
+          "file": "29_tcl_isolation_level.sql",
+          "description": "SET TRANSACTION ISOLATION LEVEL"
+        }
+      ]
+    },
+    {
+      "name": "SQL ACID Test Suite",
+      "tests": [
+        {
+          "file": "test001.sql",
+          "description": "convention test001"
+        },
+        {
+          "file": "test002.sql",
+          "description": "convention test002"
+        },
+        {
+          "file": "test004.sql",
+          "description": "convention test004"
+        },
+        {
+          "file": "test008.sql",
+          "description": "compliance test008"
+        },
+        {
+          "file": "test014.sql",
+          "description": "compliance test014"
+        },
+        {
+          "file": "test015.sql",
+          "description": "compliance test015"
+        },
+        {
+          "file": "test016.sql",
+          "description": "compliance test016"
+        },
+        {
+          "file": "test017.sql",
+          "description": "compliance test017"
+        },
+        {
+          "file": "test018.sql",
+          "description": "compliance test018"
+        },
+        {
+          "file": "test022_minimal.sql",
+          "description": "test022 minimal case"
+        },
+        {
+          "file": "test022_bisect.sql",
+          "description": "test022 bisect case"
+        },
+        {
+          "file": "test022_debug.sql",
+          "description": "test022 debug case"
+        },
+        {
+          "file": "test026.sql",
+          "description": "convention test026"
+        },
+        {
+          "file": "mocksql_coalesce.sql",
+          "description": "mocksql coalesce support"
+        },
+        {
+          "file": "mocksql_float.sql",
+          "description": "mocksql float support"
+        },
+        {
+          "file": "mocksql_isnull.sql",
+          "description": "mocksql isnull support"
+        },
+        {
+          "file": "mocksql_money.sql",
+          "description": "mocksql money support"
+        },
+        {
+          "file": "mocksql_smallint.sql",
+          "description": "mocksql smallint support"
+        }
+      ]
+    },
+    {
+      "name": "SQL Server Documentation Examples",
+      "tests": [
+        {
+          "file": "doc_select_basic.sql",
+          "description": "basic select with where and order by"
+        },
+        {
+          "file": "doc_select_distinct.sql",
+          "description": "select distinct"
+        },
+        {
+          "file": "doc_aggregate_count.sql",
+          "description": "count aggregate"
+        },
+        {
+          "file": "doc_group_by.sql",
+          "description": "group by with count"
+        },
+        {
+          "file": "doc_having.sql",
+          "description": "having clause"
+        },
+        {
+          "file": "doc_top.sql",
+          "description": "top clause"
+        },
+        {
+          "file": "doc_case_simple.sql",
+          "description": "simple case expression"
+        },
+        {
+          "file": "doc_case_searched.sql",
+          "description": "searched case expression"
+        },
+        {
+          "file": "doc_in_operator.sql",
+          "description": "in operator"
+        },
+        {
+          "file": "doc_between.sql",
+          "description": "between operator"
+        },
+        {
+          "file": "doc_like_pattern.sql",
+          "description": "like pattern matching"
+        },
+        {
+          "file": "doc_null_check.sql",
+          "description": "is null check"
+        },
+        {
+          "file": "doc_not_null.sql",
+          "description": "is not null check"
+        },
+        {
+          "file": "doc_concat.sql",
+          "description": "string concatenation"
+        },
+        {
+          "file": "doc_subquery_in.sql",
+          "description": "subquery with in"
+        },
+        {
+          "file": "doc_union.sql",
+          "description": "union operator"
+        },
+        {
+          "file": "doc_union_all.sql",
+          "description": "union all operator"
+        },
+        {
+          "file": "doc_cte_simple.sql",
+          "description": "common table expression"
+        },
+        {
+          "file": "doc_derived_table.sql",
+          "description": "derived table"
+        },
+        {
+          "file": "doc_exists.sql",
+          "description": "exists subquery"
+        },
+        {
+          "file": "doc_coalesce.sql",
+          "description": "coalesce function"
+        },
+        {
+          "file": "doc_isnull.sql",
+          "description": "isnull function"
+        }
+      ]
+    },
+    {
+      "name": "SQL Logic Test Suite",
+      "tests": [
+        {
+          "file": "slt_arithmetic_basic.sql",
+          "description": "basic arithmetic operations"
+        },
+        {
+          "file": "slt_comparison_ops.sql",
+          "description": "comparison operators"
+        },
+        {
+          "file": "slt_logical_ops.sql",
+          "description": "logical operators"
+        },
+        {
+          "file": "slt_null_arithmetic.sql",
+          "description": "null in arithmetic"
+        },
+        {
+          "file": "slt_null_comparison.sql",
+          "description": "null in comparison"
+        },
+        {
+          "file": "slt_null_logical.sql",
+          "description": "null in logical operations"
+        },
+        {
+          "file": "slt_string_functions.sql",
+          "description": "string functions"
+        },
+        {
+          "file": "slt_string_like.sql",
+          "description": "like pattern matching"
+        },
+        {
+          "file": "slt_aggregate_sum.sql",
+          "description": "sum aggregate"
+        },
+        {
+          "file": "slt_aggregate_avg.sql",
+          "description": "avg aggregate"
+        },
+        {
+          "file": "slt_aggregate_minmax.sql",
+          "description": "min and max aggregates"
+        },
+        {
+          "file": "slt_aggregate_count_distinct.sql",
+          "description": "count distinct"
+        },
+        {
+          "file": "slt_order_by_asc.sql",
+          "description": "order by ascending"
+        },
+        {
+          "file": "slt_order_by_desc.sql",
+          "description": "order by descending"
+        },
+        {
+          "file": "slt_inner_join.sql",
+          "description": "inner join"
+        },
+        {
+          "file": "slt_left_join.sql",
+          "description": "left join"
+        },
+        {
+          "file": "slt_cross_join.sql",
+          "description": "cross join"
+        },
+        {
+          "file": "slt_subquery_scalar.sql",
+          "description": "scalar subquery"
+        },
+        {
+          "file": "slt_values_table.sql",
+          "description": "values table constructor"
+        },
+        {
+          "file": "slt_intersect.sql",
+          "description": "intersect operator"
+        },
+        {
+          "file": "slt_except.sql",
+          "description": "except operator"
+        },
+        {
+          "file": "slt_cast_int.sql",
+          "description": "cast to int"
+        },
+        {
+          "file": "slt_cast_varchar.sql",
+          "description": "cast to varchar"
+        },
+        {
+          "file": "slt_math_functions.sql",
+          "description": "math functions"
+        },
+        {
+          "file": "slt_nested_case.sql",
+          "description": "nested case expressions"
+        },
+        {
+          "file": "slt_multiple_aggregates.sql",
+          "description": "multiple aggregates"
+        },
+        {
+          "file": "slt_where_complex.sql",
+          "description": "complex where conditions"
+        }
+      ]
+    },
+    {
+      "name": "Data Type Boundary Tests",
+      "tests": [
+        {
+          "file": "boundary_int_positive.sql",
+          "description": "int positive boundaries"
+        },
+        {
+          "file": "boundary_int_negative.sql",
+          "description": "int negative boundaries"
+        },
+        {
+          "file": "boundary_smallint.sql",
+          "description": "smallint boundaries"
+        },
+        {
+          "file": "boundary_float_special.sql",
+          "description": "float special values"
+        },
+        {
+          "file": "boundary_float_precision.sql",
+          "description": "float precision"
+        },
+        {
+          "file": "boundary_money.sql",
+          "description": "money boundaries"
+        },
+        {
+          "file": "boundary_string_empty.sql",
+          "description": "empty and single char strings"
+        },
+        {
+          "file": "boundary_string_long.sql",
+          "description": "long strings"
+        }
+      ]
+    },
+    {
+      "name": "JOIN Variations",
+      "tests": [
+        {
+          "file": "join_inner_simple.sql",
+          "description": "simple inner join"
+        },
+        {
+          "file": "join_inner_multiple_conditions.sql",
+          "description": "inner join multiple conditions"
+        },
+        {
+          "file": "join_left_simple.sql",
+          "description": "simple left join"
+        },
+        {
+          "file": "join_left_with_where.sql",
+          "description": "left join with where"
+        },
+        {
+          "file": "join_self_sequential.sql",
+          "description": "self join sequential"
+        },
+        {
+          "file": "join_multiple_tables.sql",
+          "description": "multiple joins"
+        }
+      ]
+    },
+    {
+      "name": "NULL Handling Edge Cases",
+      "tests": [
+        {
+          "file": "null_comparison_equals.sql",
+          "description": "null equals comparison"
+        },
+        {
+          "file": "null_comparison_not_equals.sql",
+          "description": "null not equals comparison"
+        },
+        {
+          "file": "null_arithmetic_all_ops.sql",
+          "description": "null in arithmetic"
+        },
+        {
+          "file": "null_and_logic.sql",
+          "description": "null and logic"
+        },
+        {
+          "file": "null_or_logic.sql",
+          "description": "null or logic"
+        },
+        {
+          "file": "null_not_logic.sql",
+          "description": "null not logic"
+        },
+        {
+          "file": "null_coalesce_chain.sql",
+          "description": "coalesce chain"
+        },
+        {
+          "file": "null_isnull_vs_coalesce.sql",
+          "description": "isnull vs coalesce"
+        },
+        {
+          "file": "null_in_where.sql",
+          "description": "null in where clauses"
+        }
+      ]
+    },
+    {
+      "name": "Aggregate Function Variations",
+      "tests": [
+        {
+          "file": "aggregate_count_all.sql",
+          "description": "count star variations"
+        },
+        {
+          "file": "aggregate_count_column.sql",
+          "description": "count column"
+        },
+        {
+          "file": "aggregate_sum_variations.sql",
+          "description": "sum variations"
+        },
+        {
+          "file": "aggregate_avg_variations.sql",
+          "description": "avg variations"
+        },
+        {
+          "file": "aggregate_min_max_variations.sql",
+          "description": "min max variations"
+        },
+        {
+          "file": "aggregate_combined.sql",
+          "description": "combined aggregates"
+        },
+        {
+          "file": "aggregate_with_null.sql",
+          "description": "aggregates with null"
+        },
+        {
+          "file": "aggregate_empty_result.sql",
+          "description": "aggregates on empty result"
+        }
+      ]
+    },
+    {
+      "name": "CRUD Operations",
+      "tests": [
+        {
+          "file": "crud_insert_single.sql",
+          "description": "insert single row"
+        },
+        {
+          "file": "crud_insert_multiple.sql",
+          "description": "insert multiple rows"
+        },
+        {
+          "file": "crud_insert_column_order.sql",
+          "description": "insert different column order"
+        },
+        {
+          "file": "crud_insert_with_null.sql",
+          "description": "insert with null values"
+        },
+        {
+          "file": "crud_update_single_column.sql",
+          "description": "update single column"
+        },
+        {
+          "file": "crud_update_multiple_columns.sql",
+          "description": "update multiple columns"
+        },
+        {
+          "file": "crud_update_with_condition.sql",
+          "description": "update with where condition"
+        },
+        {
+          "file": "crud_update_to_null.sql",
+          "description": "update to null"
+        },
+        {
+          "file": "crud_update_multiple_rows.sql",
+          "description": "update multiple rows"
+        },
+        {
+          "file": "crud_delete_single.sql",
+          "description": "delete single row"
+        },
+        {
+          "file": "crud_delete_multiple.sql",
+          "description": "delete multiple rows"
+        },
+        {
+          "file": "crud_delete_with_condition.sql",
+          "description": "delete with complex where"
+        },
+        {
+          "file": "crud_delete_with_in.sql",
+          "description": "delete with in clause"
+        }
+      ]
+    },
+    {
+      "name": "WHERE Clause Patterns",
+      "tests": [
+        {
+          "file": "where_and_chain.sql",
+          "description": "where with and chain"
+        },
+        {
+          "file": "where_or_chain.sql",
+          "description": "where with or chain"
+        },
+        {
+          "file": "where_and_or_mix.sql",
+          "description": "where and or mix"
+        },
+        {
+          "file": "where_nested_parens.sql",
+          "description": "where nested parentheses"
+        },
+        {
+          "file": "where_in_list.sql",
+          "description": "where in list"
+        },
+        {
+          "file": "where_not_in.sql",
+          "description": "where not in"
+        },
+        {
+          "file": "where_not_equals.sql",
+          "description": "where not and not equals"
+        },
+        {
+          "file": "where_all_comparisons.sql",
+          "description": "where all comparison operators"
+        },
+        {
+          "file": "where_string_comparison.sql",
+          "description": "where string comparisons"
+        }
+      ]
+    },
+    {
+      "name": "ORDER BY Patterns",
+      "tests": [
+        {
+          "file": "orderby_single_asc.sql",
+          "description": "order by single ascending"
+        },
+        {
+          "file": "orderby_single_desc.sql",
+          "description": "order by single descending"
+        },
+        {
+          "file": "orderby_multiple_same.sql",
+          "description": "order by multiple same direction"
+        },
+        {
+          "file": "orderby_multiple_mixed.sql",
+          "description": "order by multiple mixed direction"
+        },
+        {
+          "file": "orderby_with_where.sql",
+          "description": "order by with where"
+        },
+        {
+          "file": "orderby_number_position.sql",
+          "description": "order by column position"
+        }
+      ]
+    },
+    {
+      "name": "CASE Expressions",
+      "tests": [
+        {
+          "file": "case_simple_two_when.sql",
+          "description": "simple case two when"
+        },
+        {
+          "file": "case_simple_with_else.sql",
+          "description": "simple case with else"
+        },
+        {
+          "file": "case_searched_conditions.sql",
+          "description": "searched case with conditions"
+        },
+        {
+          "file": "case_searched_with_else.sql",
+          "description": "searched case with else"
+        },
+        {
+          "file": "case_with_null.sql",
+          "description": "case with null handling"
+        },
+        {
+          "file": "case_in_where.sql",
+          "description": "case in where clause"
+        },
+        {
+          "file": "case_in_orderby.sql",
+          "description": "case in order by"
+        },
+        {
+          "file": "case_nested_simple.sql",
+          "description": "nested case expressions"
+        },
+        {
+          "file": "case_multiple_columns.sql",
+          "description": "multiple case expressions"
+        }
+      ]
+    },
+    {
+      "name": "SELECT Variations",
+      "tests": [
+        {
+          "file": "select_star.sql",
+          "description": "select star"
+        },
+        {
+          "file": "select_specific_columns.sql",
+          "description": "select specific columns"
+        },
+        {
+          "file": "select_with_aliases.sql",
+          "description": "select with aliases"
+        },
+        {
+          "file": "select_expressions.sql",
+          "description": "select with expressions"
+        },
+        {
+          "file": "select_literals.sql",
+          "description": "select with literals"
+        },
+        {
+          "file": "select_duplicate_columns.sql",
+          "description": "select duplicate columns"
+        },
+        {
+          "file": "select_string_concat.sql",
+          "description": "select string concatenation"
+        },
+        {
+          "file": "select_no_from.sql",
+          "description": "select with no from clause"
+        }
+      ]
+    },
+    {
+      "name": "Integration Tests from mocksql/tests/integration.rs",
+      "tests": [
+        {
+          "file": "030_integration_order_by_asc.sql",
+          "description": "order by asc"
+        },
+        {
+          "file": "031_integration_order_by_desc.sql",
+          "description": "order by desc"
+        },
+        {
+          "file": "032_integration_top_n_limits_rows.sql",
+          "description": "top n limits rows"
+        },
+        {
+          "file": "033_integration_offset_fetch_pagination.sql",
+          "description": "offset fetch pagination"
+        },
+        {
+          "file": "034_integration_delete_with_where.sql",
+          "description": "delete with where"
+        },
+        {
+          "file": "035_integration_delete_all_rows.sql",
+          "description": "delete all rows"
+        },
+        {
+          "file": "036_integration_where_is_null.sql",
+          "description": "where is null"
+        },
+        {
+          "file": "037_integration_where_is_not_null.sql",
+          "description": "where is not null"
+        },
+        {
+          "file": "038_integration_where_in_list.sql",
+          "description": "where in list"
+        },
+        {
+          "file": "039_integration_where_not_in_list.sql",
+          "description": "where not in list"
+        },
+        {
+          "file": "040_integration_union_removes_duplicates.sql",
+          "description": "union removes duplicates"
+        },
+        {
+          "file": "041_integration_union_all_keeps_duplicates.sql",
+          "description": "union all keeps duplicates"
+        },
+        {
+          "file": "042_integration_union_no_duplicates.sql",
+          "description": "union no duplicates"
+        },
+        {
+          "file": "043_integration_union_with_where_clause.sql",
+          "description": "union with where clause"
+        },
+        {
+          "file": "044_integration_union_all_with_where.sql",
+          "description": "union all with where"
+        },
+        {
+          "file": "045_integration_union_empty_result.sql",
+          "description": "union empty result"
+        },
+        {
+          "file": "046_integration_union_one_empty_table.sql",
+          "description": "union one empty table"
+        },
+        {
+          "file": "047_integration_union_with_order_by.sql",
+          "description": "union with order by"
+        },
+        {
+          "file": "048_integration_union_all_different_row_counts.sql",
+          "description": "union all different row counts"
+        },
+        {
+          "file": "049_integration_case_when_simple.sql",
+          "description": "case when simple"
+        },
+        {
+          "file": "050_integration_case_when_multiple_conditions.sql",
+          "description": "case when multiple conditions"
+        },
+        {
+          "file": "051_integration_case_when_no_else.sql",
+          "description": "case when no else"
+        },
+        {
+          "file": "052_integration_case_with_equals.sql",
+          "description": "case with equals"
+        },
+        {
+          "file": "053_integration_case_with_less_than.sql",
+          "description": "case with less than"
+        },
+        {
+          "file": "054_integration_case_with_not_equal.sql",
+          "description": "case with not equal"
+        },
+        {
+          "file": "055_integration_case_with_where_clause.sql",
+          "description": "case with where clause"
+        },
+        {
+          "file": "056_integration_case_with_order_by.sql",
+          "description": "case with order by"
+        },
+        {
+          "file": "057_integration_case_numeric_comparison.sql",
+          "description": "case numeric comparison"
+        },
+        {
+          "file": "058_integration_having_count_greater_than.sql",
+          "description": "having count greater than"
+        },
+        {
+          "file": "059_integration_having_count_equals.sql",
+          "description": "having count equals"
+        },
+        {
+          "file": "060_integration_having_sum_greater_than.sql",
+          "description": "having sum greater than"
+        },
+        {
+          "file": "061_integration_having_min_less_than.sql",
+          "description": "having min less than"
+        },
+        {
+          "file": "062_integration_having_max_greater_equal.sql",
+          "description": "having max greater equal"
+        },
+        {
+          "file": "063_integration_having_avg_less_equal.sql",
+          "description": "having avg less equal"
+        },
+        {
+          "file": "064_integration_having_no_groups_pass.sql",
+          "description": "having no groups pass"
+        },
+        {
+          "file": "065_integration_having_all_groups_pass.sql",
+          "description": "having all groups pass"
+        },
+        {
+          "file": "066_integration_having_with_order_by.sql",
+          "description": "having with order by"
+        },
+        {
+          "file": "067_integration_subquery_in_where_clause.sql",
+          "description": "subquery in where clause"
+        },
+        {
+          "file": "068_integration_subquery_in_where_no_matches.sql",
+          "description": "subquery in where no matches"
+        },
+        {
+          "file": "069_integration_subquery_in_where_all_match.sql",
+          "description": "subquery in where all match"
+        },
+        {
+          "file": "070_integration_subquery_not_in.sql",
+          "description": "subquery not in"
+        },
+        {
+          "file": "071_integration_subquery_with_multiple_results.sql",
+          "description": "subquery with multiple results"
+        },
+        {
+          "file": "072_integration_subquery_empty_result.sql",
+          "description": "subquery empty result"
+        },
+        {
+          "file": "073_integration_subquery_with_additional_where.sql",
+          "description": "subquery with additional where"
+        },
+        {
+          "file": "074_integration_subquery_nested_filtering.sql",
+          "description": "subquery nested filtering"
+        },
+        {
+          "file": "075_integration_left_join_includes_all_left_rows.sql",
+          "description": "left join includes all left rows"
+        },
+        {
+          "file": "076_integration_left_join_vs_inner_join_behavior.sql",
+          "description": "left join vs inner join behavior"
+        },
+        {
+          "file": "077_integration_left_join_no_matches_returns_left_with_nulls.sql",
+          "description": "left join no matches returns left with nulls"
+        },
+        {
+          "file": "078_integration_left_join_all_match.sql",
+          "description": "left join all match"
+        },
+        {
+          "file": "079_integration_left_join_empty_right_table.sql",
+          "description": "left join empty right table"
+        },
+        {
+          "file": "080_integration_left_join_with_where_clause.sql",
+          "description": "left join with where clause"
+        },
+        {
+          "file": "081_integration_left_join_with_column_projection.sql",
+          "description": "left join with column projection"
+        },
+        {
+          "file": "082_integration_left_join_multiple_matches.sql",
+          "description": "left join multiple matches"
+        },
+        {
+          "file": "083_integration_inner_join_two_tables.sql",
+          "description": "inner join two tables"
+        },
+        {
+          "file": "084_integration_inner_join_with_column_projection.sql",
+          "description": "inner join with column projection"
+        },
+        {
+          "file": "085_integration_inner_join_no_match_returns_empty.sql",
+          "description": "inner join no match returns empty"
+        },
+        {
+          "file": "086_integration_count_all_rows.sql",
+          "description": "count all rows"
+        },
+        {
+          "file": "087_integration_count_with_group_by.sql",
+          "description": "count with group by"
+        },
+        {
+          "file": "088_integration_sum_with_group_by.sql",
+          "description": "sum with group by"
+        },
+        {
+          "file": "089_integration_min_max_with_group_by.sql",
+          "description": "min max with group by"
+        },
+        {
+          "file": "090_integration_avg_no_group_by.sql",
+          "description": "avg no group by"
+        },
+        {
+          "file": "091_integration_full_tds_handshake_and_query.sql",
+          "description": "full tds handshake and query"
+        },
+        {
+          "file": "092_integration_query_missing_table_returns_no_response.sql",
+          "description": "query missing table returns no response"
+        },
+        {
+          "file": "093_integration_select_specific_columns.sql",
+          "description": "select specific columns"
+        },
+        {
+          "file": "094_integration_select_with_where_filter.sql",
+          "description": "select with where filter"
+        },
+        {
+          "file": "095_integration_select_specific_columns_with_where_filter.sql",
+          "description": "select specific columns with where filter"
+        },
+        {
+          "file": "096_integration_select_where_no_match_returns_empty_result.sql",
+          "description": "select where no match returns empty result"
+        },
+        {
+          "file": "097_integration_insert_adds_row_and_select_returns_it.sql",
+          "description": "insert adds row and select returns it"
+        },
+        {
+          "file": "098_integration_insert_multiple_rows.sql",
+          "description": "insert multiple rows"
+        },
+        {
+          "file": "099_integration_update_returns_correct_row_count.sql",
+          "description": "update returns correct row count"
+        },
+        {
+          "file": "100_integration_delete_returns_correct_row_count.sql",
+          "description": "delete returns correct row count"
+        },
+        {
+          "file": "101_integration_update_modifies_existing_row.sql",
+          "description": "update modifies existing row"
+        },
+        {
+          "file": "102_integration_update_without_where_modifies_all_rows.sql",
+          "description": "update without where modifies all rows"
+        },
+        {
+          "file": "103_integration_insert_then_update_then_select.sql",
+          "description": "insert then update then select"
+        },
+        {
+          "file": "104_integration_create_table_creates_empty_json_file.sql",
+          "description": "create table creates empty json file"
+        },
+        {
+          "file": "105_integration_create_table_then_insert_and_select.sql",
+          "description": "create table then insert and select"
+        },
+        {
+          "file": "106_integration_create_table_is_idempotent.sql",
+          "description": "create table is idempotent"
+        },
+        {
+          "file": "107_integration_set_statement_returns_done.sql",
+          "description": "set statement returns done"
+        },
+        {
+          "file": "108_integration_select_1_returns_value.sql",
+          "description": "select 1 returns value"
+        },
+        {
+          "file": "109_integration_select_version_returns_response.sql",
+          "description": "select version returns response"
+        },
+        {
+          "file": "110_integration_select_at_variable_returns_response.sql",
+          "description": "select at variable returns response"
+        },
+        {
+          "file": "111_integration_unparseable_sql_returns_done_without_crash.sql",
+          "description": "unparseable sql returns done without crash"
+        },
+        {
+          "file": "112_integration_where_like.sql",
+          "description": "where like"
+        },
+        {
+          "file": "113_integration_where_not_like.sql",
+          "description": "where not like"
+        },
+        {
+          "file": "114_integration_where_and.sql",
+          "description": "where and"
+        },
+        {
+          "file": "115_integration_where_or.sql",
+          "description": "where or"
+        },
+        {
+          "file": "116_integration_delete_without_where_removes_all_rows.sql",
+          "description": "delete without where removes all rows"
+        },
+        {
+          "file": "117_integration_insert_missing_table_is_noop.sql",
+          "description": "insert missing table is noop"
+        },
+        {
+          "file": "118_integration_update_missing_table_is_noop.sql",
+          "description": "update missing table is noop"
+        },
+        {
+          "file": "119_integration_drop_table_removes_file.sql",
+          "description": "drop table removes file"
+        },
+        {
+          "file": "120_integration_drop_table_if_exists_with_missing_table.sql",
+          "description": "drop table if exists with missing table"
+        },
+        {
+          "file": "121_integration_drop_table_case_insensitive.sql",
+          "description": "drop table case insensitive"
+        },
+        {
+          "file": "122_integration_drop_then_create_then_insert.sql",
+          "description": "drop then create then insert"
+        },
+        {
+          "file": "123_integration_alter_table_returns_done.sql",
+          "description": "alter table returns done"
+        },
+        {
+          "file": "124_integration_alter_table_does_not_affect_data.sql",
+          "description": "alter table does not affect data"
+        },
+        {
+          "file": "125_integration_truncate_table_removes_all_rows.sql",
+          "description": "truncate table removes all rows"
+        },
+        {
+          "file": "126_integration_truncate_table_keeps_file.sql",
+          "description": "truncate table keeps file"
+        },
+        {
+          "file": "127_integration_truncate_then_insert.sql",
+          "description": "truncate then insert"
+        },
+        {
+          "file": "128_integration_truncate_case_insensitive.sql",
+          "description": "truncate case insensitive"
+        },
+        {
+          "file": "129_integration_grant_returns_done.sql",
+          "description": "grant returns done"
+        },
+        {
+          "file": "130_integration_revoke_returns_done.sql",
+          "description": "revoke returns done"
+        },
+        {
+          "file": "131_integration_grant_all_privileges.sql",
+          "description": "grant all privileges"
+        },
+        {
+          "file": "132_integration_grant_does_not_affect_queries.sql",
+          "description": "grant does not affect queries"
+        },
+        {
+          "file": "133_integration_revoke_does_not_affect_queries.sql",
+          "description": "revoke does not affect queries"
+        },
+        {
+          "file": "134_integration_begin_transaction_returns_done.sql",
+          "description": "begin transaction returns done"
+        },
+        {
+          "file": "135_integration_commit_returns_done.sql",
+          "description": "commit returns done"
+        },
+        {
+          "file": "136_integration_rollback_returns_done.sql",
+          "description": "rollback returns done"
+        },
+        {
+          "file": "137_integration_savepoint_returns_done.sql",
+          "description": "savepoint returns done"
+        },
+        {
+          "file": "138_integration_rollback_to_savepoint_returns_done.sql",
+          "description": "rollback to savepoint returns done"
+        },
+        {
+          "file": "139_integration_release_savepoint_returns_done.sql",
+          "description": "release savepoint returns done"
+        },
+        {
+          "file": "140_integration_set_transaction_returns_done.sql",
+          "description": "set transaction returns done"
+        },
+        {
+          "file": "141_integration_transaction_workflow_all_changes_persist.sql",
+          "description": "transaction workflow all changes persist"
+        },
+        {
+          "file": "142_integration_rollback_does_not_undo_changes.sql",
+          "description": "rollback does not undo changes"
+        },
+        {
+          "file": "143_integration_nested_savepoints.sql",
+          "description": "nested savepoints"
+        },
+        {
+          "file": "144_integration_parameterized_query_select.sql",
+          "description": "parameterized query select"
+        },
+        {
+          "file": "145_integration_parameterized_query_update.sql",
+          "description": "parameterized query update"
+        },
+        {
+          "file": "146_integration_parameterized_query_multiple_params.sql",
+          "description": "parameterized query multiple params"
+        },
+        {
+          "file": "147_integration_select_distinct_removes_duplicates.sql",
+          "description": "select distinct removes duplicates"
+        },
+        {
+          "file": "148_integration_select_distinct_all_columns.sql",
+          "description": "select distinct all columns"
+        },
+        {
+          "file": "149_integration_select_distinct_multiple_columns.sql",
+          "description": "select distinct multiple columns"
+        },
+        {
+          "file": "150_integration_select_distinct_with_where.sql",
+          "description": "select distinct with where"
+        },
+        {
+          "file": "151_integration_select_distinct_with_order_by.sql",
+          "description": "select distinct with order by"
+        },
+        {
+          "file": "152_integration_select_distinct_with_top.sql",
+          "description": "select distinct with top"
+        },
+        {
+          "file": "153_integration_select_distinct_no_duplicates_returns_all.sql",
+          "description": "select distinct no duplicates returns all"
+        },
+        {
+          "file": "154_integration_select_distinct_all_duplicates.sql",
+          "description": "select distinct all duplicates"
+        },
+        {
+          "file": "155_integration_concurrent_inserts_no_lost_updates.sql",
+          "description": "concurrent inserts no lost updates"
+        },
+        {
+          "file": "156_integration_concurrent_updates_no_race_condition.sql",
+          "description": "concurrent updates no race condition"
+        },
+        {
+          "file": "157_integration_concurrent_deletes_no_corruption.sql",
+          "description": "concurrent deletes no corruption"
+        },
+        {
+          "file": "158_integration_concurrent_create_table_no_duplicate.sql",
+          "description": "concurrent create table no duplicate"
+        },
+        {
+          "file": "159_integration_concurrent_drop_and_create_no_corruption.sql",
+          "description": "concurrent drop and create no corruption"
+        },
+        {
+          "file": "160_integration_concurrent_truncate_no_corruption.sql",
+          "description": "concurrent truncate no corruption"
+        },
+        {
+          "file": "161_integration_exists_with_matching_rows.sql",
+          "description": "exists with matching rows"
+        },
+        {
+          "file": "162_integration_exists_with_no_matching_rows.sql",
+          "description": "exists with no matching rows"
+        },
+        {
+          "file": "163_integration_not_exists_with_matching_rows.sql",
+          "description": "not exists with matching rows"
+        },
+        {
+          "file": "164_integration_not_exists_all_have_matches.sql",
+          "description": "not exists all have matches"
+        },
+        {
+          "file": "165_integration_exists_with_additional_where_clause.sql",
+          "description": "exists with additional where clause"
+        },
+        {
+          "file": "166_integration_exists_uncorrelated_subquery.sql",
+          "description": "exists uncorrelated subquery"
+        },
+        {
+          "file": "167_integration_not_exists_uncorrelated_empty_table.sql",
+          "description": "not exists uncorrelated empty table"
+        },
+        {
+          "file": "168_integration_exists_with_qualified_column_names.sql",
+          "description": "exists with qualified column names"
+        },
+        {
+          "file": "169_integration_exists_multiple_conditions.sql",
+          "description": "exists multiple conditions"
+        },
+        {
+          "file": "170_integration_string_func_upper.sql",
+          "description": "string func upper"
+        },
+        {
+          "file": "171_integration_string_func_lower.sql",
+          "description": "string func lower"
+        },
+        {
+          "file": "172_integration_string_func_concat.sql",
+          "description": "string func concat"
+        },
+        {
+          "file": "173_integration_string_func_concat_multiple_args.sql",
+          "description": "string func concat multiple args"
+        },
+        {
+          "file": "174_integration_string_func_trim.sql",
+          "description": "string func trim"
+        },
+        {
+          "file": "175_integration_string_func_substring.sql",
+          "description": "string func substring"
+        },
+        {
+          "file": "176_integration_string_func_substring_middle.sql",
+          "description": "string func substring middle"
+        },
+        {
+          "file": "177_integration_string_func_combined.sql",
+          "description": "string func combined"
+        },
+        {
+          "file": "178_integration_string_func_with_literals.sql",
+          "description": "string func with literals"
+        },
+        {
+          "file": "179_integration_string_func_nested.sql",
+          "description": "string func nested"
+        },
+        {
+          "file": "180_integration_date_func_getdate.sql",
+          "description": "date func getdate"
+        },
+        {
+          "file": "181_integration_date_func_dateadd_days.sql",
+          "description": "date func dateadd days"
+        },
+        {
+          "file": "182_integration_date_func_dateadd_months.sql",
+          "description": "date func dateadd months"
+        },
+        {
+          "file": "183_integration_date_func_dateadd_years.sql",
+          "description": "date func dateadd years"
+        },
+        {
+          "file": "184_integration_date_func_dateadd_negative.sql",
+          "description": "date func dateadd negative"
+        },
+        {
+          "file": "185_integration_date_func_datediff_days.sql",
+          "description": "date func datediff days"
+        },
+        {
+          "file": "186_integration_date_func_datediff_months.sql",
+          "description": "date func datediff months"
+        },
+        {
+          "file": "187_integration_date_func_datediff_years.sql",
+          "description": "date func datediff years"
+        },
+        {
+          "file": "188_integration_date_func_combined.sql",
+          "description": "date func combined"
+        },
+        {
+          "file": "189_integration_date_func_with_where_clause.sql",
+          "description": "date func with where clause"
+        },
+        {
+          "file": "190_integration_cte_basic.sql",
+          "description": "cte basic"
+        },
+        {
+          "file": "191_integration_cte_with_additional_filter.sql",
+          "description": "cte with additional filter"
+        },
+        {
+          "file": "192_integration_cte_with_projection.sql",
+          "description": "cte with projection"
+        },
+        {
+          "file": "193_integration_cte_multiple_references.sql",
+          "description": "cte multiple references"
+        },
+        {
+          "file": "194_integration_cte_with_order_by.sql",
+          "description": "cte with order by"
+        },
+        {
+          "file": "195_integration_cte_empty_result.sql",
+          "description": "cte empty result"
+        },
+        {
+          "file": "196_integration_cte_with_count.sql",
+          "description": "cte with count"
+        },
+        {
+          "file": "197_integration_cte_select_star.sql",
+          "description": "cte select star"
+        },
+        {
+          "file": "198_integration_decimal_parameter_positive.sql",
+          "description": "decimal parameter positive"
+        },
+        {
+          "file": "199_integration_numeric_parameter_with_scale.sql",
+          "description": "numeric parameter with scale"
+        },
+        {
+          "file": "200_integration_decimal_parameter_negative.sql",
+          "description": "decimal parameter negative"
+        },
+        {
+          "file": "201_integration_decimal_parameter_large_value.sql",
+          "description": "decimal parameter large value"
+        },
+        {
+          "file": "202_integration_create_table_with_decimal_columns.sql",
+          "description": "create table with decimal columns"
+        },
+        {
+          "file": "203_integration_bit_parameter_true.sql",
+          "description": "bit parameter true"
+        },
+        {
+          "file": "204_integration_bit_parameter_false.sql",
+          "description": "bit parameter false"
+        },
+        {
+          "file": "205_integration_bit_parameter_multiple.sql",
+          "description": "bit parameter multiple"
+        },
+        {
+          "file": "206_integration_create_table_with_bit_column.sql",
+          "description": "create table with bit column"
+        },
+        {
+          "file": "207_integration_datetime_parameter.sql",
+          "description": "datetime parameter"
+        },
+        {
+          "file": "208_integration_datetime2_parameter.sql",
+          "description": "datetime2 parameter"
+        },
+        {
+          "file": "209_integration_create_table_with_datetime_columns.sql",
+          "description": "create table with datetime columns"
+        },
+        {
+          "file": "210_integration_uniqueidentifier_parameter.sql",
+          "description": "uniqueidentifier parameter"
+        },
+        {
+          "file": "211_integration_uniqueidentifier_parameter_multiple.sql",
+          "description": "uniqueidentifier parameter multiple"
+        },
+        {
+          "file": "212_integration_create_table_with_uniqueidentifier_column.sql",
+          "description": "create table with uniqueidentifier column"
+        },
+        {
+          "file": "213_integration_varbinary_parameter.sql",
+          "description": "varbinary parameter"
+        },
+        {
+          "file": "214_integration_varbinary_parameter_empty.sql",
+          "description": "varbinary parameter empty"
+        },
+        {
+          "file": "215_integration_varbinary_parameter_large.sql",
+          "description": "varbinary parameter large"
+        },
+        {
+          "file": "216_integration_create_table_with_varbinary_column.sql",
+          "description": "create table with varbinary column"
+        },
+        {
+          "file": "217_integration_create_table_with_float_column.sql",
+          "description": "create table with float column"
+        },
+        {
+          "file": "218_integration_select_float_values.sql",
+          "description": "select float values"
+        },
+        {
+          "file": "219_integration_float_parameter_in_query.sql",
+          "description": "float parameter in query"
+        },
+        {
+          "file": "220_integration_real_parameter_in_query.sql",
+          "description": "real parameter in query"
+        },
+        {
+          "file": "221_integration_float_null_handling.sql",
+          "description": "float null handling"
+        },
+        {
+          "file": "222_integration_create_table_with_smallint_column.sql",
+          "description": "create table with smallint column"
+        },
+        {
+          "file": "223_integration_select_smallint_values.sql",
+          "description": "select smallint values"
+        },
+        {
+          "file": "224_integration_smallint_parameter_in_query.sql",
+          "description": "smallint parameter in query"
+        },
+        {
+          "file": "225_integration_smallint_parameter_equality.sql",
+          "description": "smallint parameter equality"
+        },
+        {
+          "file": "226_integration_smallint_parameter_negative.sql",
+          "description": "smallint parameter negative"
+        },
+        {
+          "file": "227_integration_smallint_null_handling.sql",
+          "description": "smallint null handling"
+        },
+        {
+          "file": "228_integration_create_table_with_money_column.sql",
+          "description": "create table with money column"
+        },
+        {
+          "file": "229_integration_select_money_values.sql",
+          "description": "select money values"
+        },
+        {
+          "file": "230_integration_money_parameter_in_query.sql",
+          "description": "money parameter in query"
+        },
+        {
+          "file": "231_integration_money_parameter_equality.sql",
+          "description": "money parameter equality"
+        },
+        {
+          "file": "232_integration_money_parameter_negative.sql",
+          "description": "money parameter negative"
+        },
+        {
+          "file": "233_integration_money_parameter_large_value.sql",
+          "description": "money parameter large value"
+        },
+        {
+          "file": "234_integration_money_null_handling.sql",
+          "description": "money null handling"
+        },
+        {
+          "file": "235_integration_coalesce_first_non_null.sql",
+          "description": "coalesce first non null"
+        },
+        {
+          "file": "236_integration_coalesce_all_null_returns_null.sql",
+          "description": "coalesce all null returns null"
+        },
+        {
+          "file": "237_integration_coalesce_with_literals.sql",
+          "description": "coalesce with literals"
+        },
+        {
+          "file": "238_integration_coalesce_with_multiple_values.sql",
+          "description": "coalesce with multiple values"
+        },
+        {
+          "file": "239_integration_isnull_basic.sql",
+          "description": "isnull basic"
+        },
+        {
+          "file": "240_integration_isnull_with_numeric_default.sql",
+          "description": "isnull with numeric default"
+        },
+        {
+          "file": "241_integration_isnull_non_null_returns_original.sql",
+          "description": "isnull non null returns original"
+        },
+        {
+          "file": "242_integration_null_handling_in_where_clause.sql",
+          "description": "null handling in where clause"
+        },
+        {
+          "file": "243_integration_null_handling_where_not_null.sql",
+          "description": "null handling where not null"
+        },
+        {
+          "file": "244_integration_values_simple.sql",
+          "description": "values simple"
+        },
+        {
+          "file": "245_integration_values_multiple_rows.sql",
+          "description": "values multiple rows"
+        },
+        {
+          "file": "246_integration_values_single_column.sql",
+          "description": "values single column"
+        },
+        {
+          "file": "247_integration_values_with_union.sql",
+          "description": "values with union"
+        },
+        {
+          "file": "248_integration_cast_to_int.sql",
+          "description": "cast to int"
+        },
+        {
+          "file": "249_integration_cast_to_varchar.sql",
+          "description": "cast to varchar"
+        },
+        {
+          "file": "250_integration_cast_string_to_int.sql",
+          "description": "cast string to int"
+        },
+        {
+          "file": "251_integration_cast_to_float.sql",
+          "description": "cast to float"
+        },
+        {
+          "file": "252_integration_cast_in_where_clause.sql",
+          "description": "cast in where clause"
+        },
+        {
+          "file": "253_integration_cast_rounding_up.sql",
+          "description": "cast rounding up"
+        },
+        {
+          "file": "254_integration_cast_rounding_down.sql",
+          "description": "cast rounding down"
+        },
+        {
+          "file": "255_integration_cast_null_handling.sql",
+          "description": "cast null handling"
+        },
+        {
+          "file": "256_integration_case_expression_simple.sql",
+          "description": "case expression simple"
+        },
+        {
+          "file": "257_integration_case_expression_false.sql",
+          "description": "case expression false"
+        },
+        {
+          "file": "258_integration_arithmetic_addition.sql",
+          "description": "arithmetic addition"
+        },
+        {
+          "file": "259_integration_arithmetic_multiplication.sql",
+          "description": "arithmetic multiplication"
+        },
+        {
+          "file": "260_integration_arithmetic_precedence.sql",
+          "description": "arithmetic precedence"
+        },
+        {
+          "file": "261_integration_comparison_operators.sql",
+          "description": "comparison operators"
+        },
+        {
+          "file": "262_integration_string_concatenation.sql",
+          "description": "string concatenation"
+        },
+        {
+          "file": "263_integration_empty_string_not_null.sql",
+          "description": "empty string not null"
+        },
+        {
+          "file": "264_integration_logical_and_operator.sql",
+          "description": "logical and operator"
+        },
+        {
+          "file": "265_integration_logical_or_operator.sql",
+          "description": "logical or operator"
+        },
+        {
+          "file": "266_integration_complex_case_expression.sql",
+          "description": "complex case expression"
+        },
+        {
+          "file": "267_integration_nested_arithmetic.sql",
+          "description": "nested arithmetic"
+        },
+        {
+          "file": "268_integration_values_with_arithmetic.sql",
+          "description": "values with arithmetic"
+        },
+        {
+          "file": "269_integration_values_with_string_concat.sql",
+          "description": "values with string concat"
+        },
+        {
+          "file": "270_integration_values_with_cast.sql",
+          "description": "values with cast"
+        },
+        {
+          "file": "271_integration_values_with_case_expression.sql",
+          "description": "values with case expression"
+        },
+        {
+          "file": "272_integration_values_with_comparison.sql",
+          "description": "values with comparison"
+        },
+        {
+          "file": "273_integration_values_complex_expression.sql",
+          "description": "values complex expression"
+        },
+        {
+          "file": "274_integration_values_string_concat_simple.sql",
+          "description": "values string concat simple"
+        },
+        {
+          "file": "275_integration_between_in_where.sql",
+          "description": "between in where"
+        },
+        {
+          "file": "276_integration_between_in_case.sql",
+          "description": "between in case"
+        },
+        {
+          "file": "277_integration_in_list_where.sql",
+          "description": "in list where"
+        },
+        {
+          "file": "278_integration_in_list_case.sql",
+          "description": "in list case"
+        },
+        {
+          "file": "279_integration_between_with_null.sql",
+          "description": "between with null"
+        },
+        {
+          "file": "280_integration_boolean_literals_in_between.sql",
+          "description": "boolean literals in between"
+        },
+        {
+          "file": "281_integration_boolean_literal_true.sql",
+          "description": "boolean literal true"
+        },
+        {
+          "file": "282_integration_boolean_literal_false.sql",
+          "description": "boolean literal false"
+        },
+        {
+          "file": "283_integration_boolean_literal_case_insensitive.sql",
+          "description": "boolean literal case insensitive"
+        },
+        {
+          "file": "284_integration_boolean_in_arithmetic.sql",
+          "description": "boolean in arithmetic"
+        },
+        {
+          "file": "285_integration_null_between_propagation.sql",
+          "description": "null between propagation"
+        },
+        {
+          "file": "286_integration_null_between_low_bound.sql",
+          "description": "null between low bound"
+        },
+        {
+          "file": "287_integration_null_between_high_bound.sql",
+          "description": "null between high bound"
+        },
+        {
+          "file": "288_integration_between_not_null_returns_boolean.sql",
+          "description": "between not null returns boolean"
+        },
+        {
+          "file": "289_integration_derived_table_with_column_aliases.sql",
+          "description": "derived table with column aliases"
+        },
+        {
+          "file": "290_integration_derived_table_single_column_alias.sql",
+          "description": "derived table single column alias"
+        },
+        {
+          "file": "291_integration_derived_table_alias_with_expressions.sql",
+          "description": "derived table alias with expressions"
+        },
+        {
+          "file": "292_integration_derived_table_alias_in_where.sql",
+          "description": "derived table alias in where"
+        },
+        {
+          "file": "293_integration_derived_table_without_column_aliases.sql",
+          "description": "derived table without column aliases"
+        },
+        {
+          "file": "294_integration_and_with_null_true.sql",
+          "description": "and with null true"
+        },
+        {
+          "file": "295_integration_and_with_null_false.sql",
+          "description": "and with null false"
+        },
+        {
+          "file": "296_integration_or_with_null_false.sql",
+          "description": "or with null false"
+        },
+        {
+          "file": "297_integration_or_with_null_true.sql",
+          "description": "or with null true"
+        },
+        {
+          "file": "298_integration_case_insensitive_column_reference.sql",
+          "description": "case insensitive column reference"
+        },
+        {
+          "file": "299_integration_order_by_with_select_alias.sql",
+          "description": "order by with select alias"
+        },
+        {
+          "file": "300_integration_is_true_predicate.sql",
+          "description": "is true predicate"
+        },
+        {
+          "file": "301_integration_is_false_predicate.sql",
+          "description": "is false predicate"
+        },
+        {
+          "file": "302_integration_null_is_not_true.sql",
+          "description": "null is not true"
+        },
+        {
+          "file": "303_integration_null_is_not_false.sql",
+          "description": "null is not false"
+        },
+        {
+          "file": "304_integration_like_percent_wildcard.sql",
+          "description": "like percent wildcard"
+        },
+        {
+          "file": "305_integration_like_underscore_wildcard.sql",
+          "description": "like underscore wildcard"
+        },
+        {
+          "file": "306_integration_like_escape_clause.sql",
+          "description": "like escape clause"
+        },
+        {
+          "file": "307_integration_like_case_sensitive.sql",
+          "description": "like case sensitive"
+        },
+        {
+          "file": "308_integration_scalar_subquery_in_case.sql",
+          "description": "scalar subquery in case"
+        },
+        {
+          "file": "309_integration_scalar_subquery_with_values.sql",
+          "description": "scalar subquery with values"
+        },
+        {
+          "file": "310_integration_exists_with_values_table.sql",
+          "description": "exists with values table"
+        },
+        {
+          "file": "311_integration_exists_correlated_with_values.sql",
+          "description": "exists correlated with values"
+        },
+        {
+          "file": "312_integration_exists_with_or_condition.sql",
+          "description": "exists with or condition"
+        },
+        {
+          "file": "313_integration_decimal_arithmetic_precision.sql",
+          "description": "decimal arithmetic precision"
+        },
+        {
+          "file": "314_integration_decimal_comparison_with_epsilon.sql",
+          "description": "decimal comparison with epsilon"
+        },
+        {
+          "file": "315_integration_sum_on_derived_table.sql",
+          "description": "sum on derived table"
+        },
+        {
+          "file": "316_integration_sum_with_where_on_derived_table.sql",
+          "description": "sum with where on derived table"
+        },
+        {
+          "file": "317_integration_count_on_derived_table.sql",
+          "description": "count on derived table"
+        },
+        {
+          "file": "318_integration_avg_on_derived_table.sql",
+          "description": "avg on derived table"
+        },
+        {
+          "file": "319_integration_min_max_on_derived_table.sql",
+          "description": "min max on derived table"
+        },
+        {
+          "file": "320_integration_sum_with_null_on_derived_table.sql",
+          "description": "sum with null on derived table"
+        },
+        {
+          "file": "321_integration_aggregate_with_complex_where.sql",
+          "description": "aggregate with complex where"
+        },
+        {
+          "file": "322_integration_group_by_on_derived_table.sql",
+          "description": "group by on derived table"
+        },
+        {
+          "file": "323_integration_scalar_subquery_with_order_by_alias.sql",
+          "description": "scalar subquery with order by alias"
+        },
+        {
+          "file": "324_integration_test001_exists_with_or.sql",
+          "description": "test001 exists with or"
+        },
+        {
+          "file": "325_integration_test022_like_predicates.sql",
+          "description": "test022 like predicates"
+        }
+      ]
+    }
+  ]
+}

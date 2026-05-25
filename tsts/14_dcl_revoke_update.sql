@@ -1,0 +1,2 @@
+-- DCL: REVOKE UPDATE
+REVOKE UPDATE ON Employees FROM admin_user;

@@ -1,0 +1,11 @@
+-- Integration test: nested_savepoints
+BEGIN TRANSACTION;
+INSERT INTO data (id) VALUES ('1');
+SAVEPOINT sp1;
+INSERT INTO data (id) VALUES ('2');
+SAVEPOINT sp2;
+INSERT INTO data (id) VALUES ('3');
+ROLLBACK TO SAVEPOINT sp2;
+ROLLBACK TO SAVEPOINT sp1;
+COMMIT;
+SELECT * FROM data;
