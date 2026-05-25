@@ -1,0 +1,2 @@
+-- DCL: GRANT SELECT
+GRANT SELECT ON Employees TO hr_user;

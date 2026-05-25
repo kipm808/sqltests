@@ -1,0 +1,15 @@
+--- src/tds/codec/token/token_feature_ext_ack.rs
++++ src/tds/codec/token/token_feature_ext_ack.rs
+@@ -45,7 +45,11 @@ impl TokenFeatureExtAck {
+                     src.advance(data_len as usize);
+                 }
+-                _ => unimplemented!("unsupported feature {}", feature_id),
++                _ => {
++                    // Ignore unsupported features (e.g., SESSIONRECOVERY=0x01) instead of panicking
++                    let data_len = src.get_u32_le();
++                    src.advance(data_len as usize);
++                }
+             }
+ 
+             if src.get_u8() == 0xFF {
+ 

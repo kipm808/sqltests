@@ -1,0 +1,5 @@
+-- MONEY boundary values
+SELECT 922337203685477.5807 AS max_money;
+SELECT -922337203685477.5808 AS min_money;
+SELECT 0.01 AS one_cent;
+SELECT 100.00 AS one_hundred;

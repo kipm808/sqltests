@@ -1,0 +1,2 @@
+-- DCL: REVOKE DELETE
+REVOKE DELETE ON Employees FROM hr_user;

@@ -1,0 +1,4 @@
+-- CAST to INT
+SELECT CAST('123' AS INT) AS result;
+SELECT CAST(123.45 AS INT) AS result;
+SELECT CAST('0' AS INT) AS result;

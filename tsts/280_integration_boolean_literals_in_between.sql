@@ -1,0 +1,3 @@
+-- Integration test: boolean_literals_in_between
+SELECT CASE WHEN TRUE BETWEEN FALSE AND TRUE THEN 1 ELSE 0 END AS r1, \
+         CASE WHEN FALSE BETWEEN FALSE AND TRUE THEN 1 ELSE 0 END AS r2;

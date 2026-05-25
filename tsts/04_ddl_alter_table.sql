@@ -1,0 +1,2 @@
+-- DDL: ALTER TABLE ADD column
+ALTER TABLE Employees ADD Email NVARCHAR(100);

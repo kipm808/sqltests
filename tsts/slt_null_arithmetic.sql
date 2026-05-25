@@ -1,0 +1,4 @@
+-- NULL in arithmetic operations
+SELECT CASE WHEN (1 + NULL) IS NULL THEN 'T' ELSE 'F' END AS result;
+SELECT CASE WHEN (NULL * 5) IS NULL THEN 'T' ELSE 'F' END AS result;
+SELECT CASE WHEN (10 / NULL) IS NULL THEN 'T' ELSE 'F' END AS result;

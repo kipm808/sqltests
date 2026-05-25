@@ -1,0 +1,7 @@
+-- Comparison operators
+SELECT CASE WHEN 5 = 5 THEN 'T' ELSE 'F' END AS result;
+SELECT CASE WHEN 5 <> 3 THEN 'T' ELSE 'F' END AS result;
+SELECT CASE WHEN 7 > 3 THEN 'T' ELSE 'F' END AS result;
+SELECT CASE WHEN 3 < 7 THEN 'T' ELSE 'F' END AS result;
+SELECT CASE WHEN 5 >= 5 THEN 'T' ELSE 'F' END AS result;
+SELECT CASE WHEN 5 <= 5 THEN 'T' ELSE 'F' END AS result;

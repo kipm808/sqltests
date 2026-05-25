@@ -1,0 +1,6 @@
+-- NULL in all arithmetic operations
+SELECT CASE WHEN (5 + NULL) IS NULL THEN 'T' ELSE 'F' END AS addition;
+SELECT CASE WHEN (5 - NULL) IS NULL THEN 'T' ELSE 'F' END AS subtraction;
+SELECT CASE WHEN (5 * NULL) IS NULL THEN 'T' ELSE 'F' END AS multiplication;
+SELECT CASE WHEN (5 / NULL) IS NULL THEN 'T' ELSE 'F' END AS division;
+SELECT CASE WHEN (5 % NULL) IS NULL THEN 'T' ELSE 'F' END AS modulo;

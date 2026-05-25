@@ -1,0 +1,2 @@
+-- DCL: GRANT ALL PRIVILEGES
+GRANT ALL PRIVILEGES ON Employees TO super_admin;
