@@ -50,12 +50,12 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let args = Args::parse();
 
     let mut config = Config::new();
-    config.host("192.168.1.220");
+    config.host("localhost");
     config.port(1433);
     config.authentication(AuthMethod::sql_server("nobody", "dontcare"));
     config.trust_cert();
 
-    println!("connecting to mocksql at 192.168.1.220:1433...");
+    println!("connecting to mocksql at localhost:1433...");
     let tcp = TcpStream::connect(config.get_addr()).await?;
     tcp.set_nodelay(true)?;
     println!("tcp connection established, starting tds handshake...");
